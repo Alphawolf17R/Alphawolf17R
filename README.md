@@ -8,7 +8,7 @@
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2200&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&lines=Halo%2C+saya+Micael%2C+ini+adalah+portofolia+saya" alt="Animasi teks" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2200&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&lines=Halo%2C+saya+Micael%2C+ini+adalah+portofolio+saya;Belajar+ngoding+sedikit+demi+sedikit;Suka+bikin+kode+yang+rapi+dan+berguna" alt="Animasi teks" />
 
 # 👋 Halo, saya Micael Yulius Pangaraga
 
@@ -17,8 +17,26 @@
 [![Follow](https://img.shields.io/github/followers/Alphawolf17R?style=for-the-badge&logo=github&label=Follow&color=2f81f7)](https://github.com/Alphawolf17R)
 [![Stars](https://img.shields.io/github/stars/Alphawolf17R?style=for-the-badge&logo=github&label=Stars&color=f0b429)](https://github.com/Alphawolf17R?tab=repositories)
 [![Repositories](https://img.shields.io/github/repos/Alphawolf17R?style=for-the-badge&logo=github&label=Repos&color=3fb950)](https://github.com/Alphawolf17R?tab=repositories)
-[![Commit Activity](https://img.shields.io/github/commit-activity/y/Alphawolf17R?style=for-the-badge&logo=github&label=Commits&color=a371f7)](https://github.com/Alphawolf17R)
 [![Profile views](https://komarev.com/ghpvc/?username=Alphawolf17R&label=Profile%20views&color=0e75b6&style=for-the-badge)](https://github.com/Alphawolf17R)
+
+</div>
+
+---
+
+## 🙋 Tentang Saya
+
+- 🎓 Mahasiswa yang sedang mendalami **Pemrograman Berbasis Objek (PBO)**.
+- 💻 Suka belajar dan bereksperimen dengan **Java, Python, C++, HTML, dan CSS**.
+- 🚀 Sedang membangun portofolio lewat tugas, praktikum, dan project kecil.
+- ✨ Percaya bahwa progress kecil yang konsisten itu penting.
+
+---
+
+## 🛠️ Tech Stack
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=java,python,cpp,html,css,git,github,vscode&theme=dark" alt="Tech stack" />
 
 </div>
 
@@ -35,57 +53,6 @@
 <img src="https://streak-stats.demolab.com/?user=Alphawolf17R&theme=radical&hide_border=true&stroke=30363d&currStreakLabel=58a6ff&fire=ff7b72" width="430" alt="Streak stats" />
 
 </div>
-
----
-
-## 🏆 Trophy Khusus Buat Kamu
-
-<div align="center">
-
-<a href="https://github.com/ryo-ma/github-profile-trophy">
-  <img src="https://github-profile-trophy.nixrajput.com/?username=Alphawolf17R&theme=radical&no-frame=true&row-wall=5&column=4" alt="GitHub trophies" />
-</a>
-
-</div>
-
----
-
-## 🛠️ Tech Stack
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=java,python,js,html,css,git,github,vscode&theme=dark" alt="Tech stack" />
-
-</div>
-
----
-
-## 🐍 Snake dari Kontribusi GitHub
-
-Animasi ular ini dibuat otomatis dari kontribusi harian kamu dan di-update tiap hari oleh GitHub Actions.
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Alphawolf17R/Alphawolf17R/output/github-contribution-grid-snake-dark.svg" />
-  <img src="https://raw.githubusercontent.com/Alphawolf17R/Alphawolf17R/output/github-contribution-grid-snake.svg" alt="GitHub contribution snake" />
-</picture>
-
-</div>
-
----
-
-## ⏱️ WakaTime Coding Stats
-
-<!--START_SECTION:waka-->
-
-```txt
-From: 20 November 2026 - To: 27 November 2026
-
-No activity tracked
-```
-
-<!--END_SECTION:waka-->
 
 ---
 
@@ -107,8 +74,23 @@ No activity tracked
 
 - ☕ **Java** — OOP, inheritance, method & parameter
 - 🧠 **Struktur data & algoritma dasar**
-- 🌐 **HTML / CSS / JavaScript** untuk frontend
+- 🌐 **HTML / CSS** untuk dasar web
 - 🐙 **Git & GitHub** workflow
+
+---
+
+## 🐍 Snake dari Kontribusi GitHub
+
+Animasi ular ini dibuat otomatis dari kontribusi harian kamu dan di-update tiap hari oleh GitHub Actions.
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Alphawolf17R/Alphawolf17R/output/github-contribution-grid-snake-dark.svg" />
+  <img src="https://raw.githubusercontent.com/Alphawolf17R/Alphawolf17R/output/github-contribution-grid-snake.svg" alt="GitHub contribution snake" />
+</picture>
+
+</div>
 
 ---
 
