@@ -1,23 +1,10 @@
 <div align="center">
 
-<img src="./profile-anim.svg" width="220" alt="Foto profil Micael" />
-
-<br/><br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:1f6feb&height=170&section=header&text=Alphawolf17R&fontSize=48&animation=fadeIn&fontColor=ffffff&desc=Java%2C%20Python%2C%20C%2B%2B%2C%20HTML%2C%20CSS&descAlignY=68&descSize=16" width="100%" alt="Header Alphawolf17R" />
+<img src="./profile-banner.svg" width="100%" alt="Banner profil Micael - serigala dan bulan" />
 
 <br/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2200&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&lines=Halo%2C+saya+Micael;Belajar+ngoding+sedikit+demi+sedikit;Suka+bikin+kode+yang+rapi+dan+berguna" alt="Animasi teks" />
-
-# 👋 Halo, saya Micael Yulius Pangaraga
-
-### [@Alphawolf17R](https://github.com/Alphawolf17R) — Java, Python, C++, HTML, CSS
-
-[![Follow](https://img.shields.io/github/followers/Alphawolf17R?style=for-the-badge&logo=github&label=Follow&color=2f81f7)](https://github.com/Alphawolf17R)
-[![Stars](https://img.shields.io/github/stars/Alphawolf17R?style=for-the-badge&logo=github&label=Stars&color=f0b429)](https://github.com/Alphawolf17R?tab=repositories)
-[![Repositories](https://img.shields.io/github/repos/Alphawolf17R?style=for-the-badge&logo=github&label=Repos&color=3fb950)](https://github.com/Alphawolf17R?tab=repositories)
-[![Profile views](https://komarev.com/ghpvc/?username=Alphawolf17R&label=Profile%20views&color=0e75b6&style=for-the-badge)](https://github.com/Alphawolf17R)
 
 </div>
 
