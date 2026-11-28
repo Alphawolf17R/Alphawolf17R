@@ -32,6 +32,16 @@
 
 ---
 
+## 🌐 Social Media
+
+<div align="center">
+
+[![Instagram](https://img.shields.io/badge/Instagram-@alphawolf25.jpg-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/alphawolf25.jpg/)
+
+</div>
+
+---
+
 ## 🛠️ Tech Stack
 
 <div align="center">
