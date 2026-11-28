@@ -30,8 +30,6 @@
 
 <img src="https://streak-stats.demolab.com/?user=Alphawolf17R&theme=radical&hide_border=true&stroke=30363d&currStreakLabel=58a6ff&fire=ff7b72" width="430" alt="Streak stats" />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Alphawolf17R&theme=radical&hide_border=true&bg_color=0d1117&color=58a6ff&line=3fb950&point=ff7b72" width="700" alt="Activity graph" />
-
 </div>
 
 ---
