@@ -25,10 +25,10 @@
 
 ## 🙋 About Me
 
-- 🎓 A student exploring IT through my college studies.
-- 💻 I enjoy learning and experimenting with **Java, Python, C++, HTML, and CSS**.
-- 🚀 Currently building my portfolio through assignments, practicals, and small projects.
-- ✨ I believe consistent small progress matters.
+- 🎓 Mahasiswa yang sedang mendalami IT dalam perkuliahan saya.
+- 💻 Suka belajar dan bereksperimen dengan **Java, Python, C++, HTML, dan CSS**.
+- 🚀 Sedang membangun portofolio lewat tugas, praktikum, dan project kecil.
+- ✨ Percaya bahwa progress kecil yang konsisten itu penting.
 
 ---
 
