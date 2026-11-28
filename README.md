@@ -99,11 +99,12 @@ Animasi ular ini dibuat otomatis dari kontribusi harian kamu dan di-update tiap 
 
 ## ⭐ Fun Facts
 
-- Suka banget sama hal yang rapi dan otomatis ✨
-- Sering ngoding sambil dengerin musik 🎧
-- Selalu berusaha bikin kode yang **bisa dibaca ulang** nanti
+- Gue suka bermain game
+- gue suka olahraga
+- gue suka hiking ke gunung
+- gue suka ngecoding sambil denger musik
 
-> _"Code yang baik bukan cuma jalan, tapi juga enak dibaca."_
+> _"Jika codingan lu merah, jangan menyerah untuk menyelesaikannya yaa."_
 
 ---
 
@@ -112,6 +113,6 @@ Animasi ular ini dibuat otomatis dari kontribusi harian kamu dan di-update tiap 
 [![Visit Profile](https://img.shields.io/badge/Visit-Profile-2f81f7?style=for-the-badge&logo=github)](https://github.com/Alphawolf17R)
 [![Star PBO](https://img.shields.io/badge/Star-PBO-f0b429?style=for-the-badge&logo=github)](https://github.com/Alphawolf17R/PBO)
 
-**Terima kasih sudah mampir! Jangan lupa ⭐ kalau kamu suka.**
+**Create By Micael YP**
 
 </div>
