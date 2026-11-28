@@ -8,7 +8,7 @@
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2200&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&lines=Halo%2C+saya+Micael%2C+ini+adalah+portofolio+saya;Belajar+ngoding+sedikit+demi+sedikit;Suka+bikin+kode+yang+rapi+dan+berguna" alt="Animasi teks" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2200&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&lines=Halo%2C+saya+Micael;Belajar+ngoding+sedikit+demi+sedikit;Suka+bikin+kode+yang+rapi+dan+berguna" alt="Animasi teks" />
 
 # 👋 Halo, saya Micael Yulius Pangaraga
 
