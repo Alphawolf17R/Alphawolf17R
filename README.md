@@ -1,5 +1,9 @@
 <div align="center">
 
+<img src="./f62c160b-1fe2-4c20-9aab-1b1a9ca0a91f.jpg" width="220" alt="Foto profil Micael" />
+
+<br/><br/>
+
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:1f6feb&height=170&section=header&text=Alphawolf17R&fontSize=48&animation=fadeIn&fontColor=ffffff&desc=Java%2C%20Python%2C%20C%2B%2B%2C%20HTML%2C%20CSS&descAlignY=68&descSize=16" width="100%" alt="Header Alphawolf17R" />
 
 <br/>
