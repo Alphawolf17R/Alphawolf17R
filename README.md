@@ -2,8 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:1f6feb&height=170&section=header&text=Alphawolf17R&fontSize=48&animation=fadeIn&fontColor=ffffff&desc=Pemrograman%20Berbasis%20Objek%20%E2%80%A2%20Java%20Enthusiast&descAlignY=68&descSize=16" width="100%" alt="Header Alphawolf17R" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2200&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&lines=Halo%2C+saya+Micael;Belajar+Java+%26+PBO+setiap+hari;Commit+kecil%2C+progress+besar;Jangan+lupa+star+repo+PBO" alt="Animasi teks" />
-
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2200&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&lines=Halo%2C+saya+Micael%2C+ini+adalah+portofolia+saya" alt="Animasi teks" />
 # 👋 Halo, saya Micael Yulius Pangaraga
 
 ### [@Alphawolf17R](https://github.com/Alphawolf17R) — Pemrograman Berbasis Objek • Java Enthusiast
