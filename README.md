@@ -47,7 +47,12 @@
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=java,python,cpp,html,css,git,github,vscode&theme=dark" alt="Tech stack" />
+<img src="https://skillicons.dev/icons?i=java,python,cpp,html,css,git,github,vscode,figma,linux,mysql,postgres&theme=dark" alt="Tech stack" />
+
+<br/>
+
+<img src="https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white" alt="Canva" />
+<img src="https://img.shields.io/badge/Atlas-1A1A1A?style=for-the-badge&logo=mongodb&logoColor=white" alt="Atlas" />
 
 </div>
 
