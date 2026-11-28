@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./f62c160b-1fe2-4c20-9aab-1b1a9ca0a91f.jpg" width="220" alt="Foto profil Micael" />
+<img src="./profile-anim.svg" width="220" alt="Foto profil Micael" />
 
 <br/><br/>
 
