@@ -58,7 +58,13 @@ Animasi ular ini dibuat otomatis dari kontribusi harian kamu dan di-update tiap 
 ## ⏱️ WakaTime Coding Stats
 
 <!--START_SECTION:waka-->
-> Aktivasi: tambahkan `WAKATIME_API_KEY` di **Settings → Secrets and variables → Actions**, lalu statistik ini akan terisi otomatis setiap hari.
+
+```txt
+From: 20 November 2026 - To: 27 November 2026
+
+No activity tracked
+```
+
 <!--END_SECTION:waka-->
 
 ---
